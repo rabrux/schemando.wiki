@@ -1,7 +1,7 @@
 # Schemando
-#### Command line tool to handle migration database schemas
+###### Command line tool to handle migration database schemas
 
-### Commands
+## Commands
 
 Schemando interface have the follow commands.
 
@@ -14,7 +14,7 @@ list			List server or migrations
 remove			Remove server or migrations
 ```
 
-#### init command
+### init command
 
 **Usage:**
 >
@@ -22,17 +22,18 @@ remove			Remove server or migrations
 init
 ```
 
-   The init command initializes a new migration schema configuration.
-   It creates schemas directory in the current directory, in this directory will be storage
+The init command initializes a new migration schema configuration.
+It creates schemas directory in the current directory, in this directory will be storage
  the config file call .conf.json and the migration schemas called file.json where file is
  the name of migration.
 
+**Example:**
 >
 ```
 	php /path/to/schemando init
 ```
 
-#### Create command
+### Create command
 
 Create new server or migration.
 
@@ -74,23 +75,60 @@ The create command have two usages:
 	php /path/to/schemando create server
 ```
 
-#### List Command
+### List Command
 
-List server or migrations.
+The list command list servers or migrations in the migration schema project.
 
 **Usage:**
 >`list [servers|migrations]`
 
-Arguments:
+**Arguments:**
+>
+```
 migrations		List all migrations in schemas directory.
 servers			List all added servers.
+```
 
-List:
-   The list command list servers or migrations in the migration schema project.
+**Example:**
+>`	php /path/to/schemando list servers`
 
-	php /path/to/schemando list servers
+### Remove Command
 
-### Schema code example
+The remove command delete a server or migration specified in item_name argument
+
+**Usage:**
+>`remove [server|migration] [item_name]`
+
+**Arguments:**
+>```
+migration		Creates a new migration schema.
+server			Creates a new server access information.
+item_name		The server or migration name to delete.
+```
+
+**Example:**
+>```
+	php /path/to/schemando remove server local
+```
+
+### Execute command
+
+The execute command dump the specified schema migration file to server.
+
+**Usage:**
+>`execute [migration_name]`
+
+**Arguments:**
+>```
+	migration_name		Migration schema to be dumped into host
+```
+
+**Example:**
+>```
+	php /path/to/schemando execute dummy
+```
+
+## Schema code example
 
 ```json
 {
