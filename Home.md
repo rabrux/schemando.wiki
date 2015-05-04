@@ -153,33 +153,33 @@ The execute command dump the specified schema migration file to server.
         }
     },
     "tables": {
-      "user": {
-          "fields": {
-              "id": "pk",
-              "user": "varchar(30) not null",
-              "pass": "varchar(32) not null",
-              "meta": "text default null",
-              "build": "text default null",
-              "status": "varchar(20) not null",
-              "token": "varchar(32) default null",
-              "keyaccess": "varchar(32)",
-              "countDown": "int(10) unsigned default null",
-              "updatedAt": "int(10) unsigned not null",
-              "createdAt": "int(10) unsigned not null",
-              "laboratory": "int(11) not null"
-          },
-          "keys": {
-              "unique": "user"
-          }
-      },
-      "laboratory": {
-          "fields": {
-              "id": "pk",
-              "meta": "text default null",
-              "updatedAt": "int(10) unsigned default null",
-              "createdAt": "int(10) unsigned not null"
-          }
-      }
+        "user": {
+            "fields": {
+                "id": "pk",
+                "user": "varchar(30) not null",
+                "pass": "varchar(32) not null",
+                "meta": "text default null",
+                "build": "text default null",
+                "status": "varchar(20) not null",
+                "token": "varchar(32) default null",
+                "keyaccess": "varchar(32)",
+                "countDown": "int(10) unsigned default null",
+                "updatedAt": "int(10) unsigned not null",
+                "createdAt": "int(10) unsigned not null",
+                "laboratory": "int(11) not null"
+            },
+            "keys": {
+                "unique": "user"
+            }
+        },
+        "laboratory": {
+            "fields": {
+                "id": "pk",
+                "meta": "text default null",
+                "updatedAt": "int(10) unsigned default null",
+                "createdAt": "int(10) unsigned not null"
+            }
+        }
     }
 }
 ```
